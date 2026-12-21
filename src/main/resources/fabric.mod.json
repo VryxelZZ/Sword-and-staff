@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "swordandstaff",
+  "version": "${version}",
+  "name": "Sword and Staff",
+  "description": "Fast-paced RPG/Anime Combat Mod for Minecraft featuring unique Swords, Staves, 4-5 hit M1 combos, 30 distinct skills, custom procedural keyframe animations, geometric VFX, and a modern combat HUD.",
+  "authors": [
+    "Sword and Staff Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.swordandstaff.SwordAndStaffMod"
+    ],
+    "client": [
+      "com.swordandstaff.client.SwordAndStaffClient"
+    ]
+  },
+  "mixins": [
+    "swordandstaff.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

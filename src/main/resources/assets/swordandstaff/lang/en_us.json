@@ -1,0 +1,21 @@
+{
+  "itemGroup.swordandstaff.weapons": "Sword and Staff",
+  "item.swordandstaff.ember_katana": "Ember Katana",
+  "item.swordandstaff.glacier_blade": "Glacier Blade",
+  "item.swordandstaff.void_greatsword": "Void Greatsword",
+  "item.swordandstaff.solar_staff": "Solar Staff",
+  "item.swordandstaff.tempest_staff": "Tempest Staff",
+  "item.swordandstaff.eclipse_staff": "Eclipse Staff",
+  "key.categories.swordandstaff": "Sword and Staff Combat",
+  "key.swordandstaff.skill_1": "Skill 1 (Quick Attack)",
+  "key.swordandstaff.skill_2": "Skill 2 (AoE Attack)",
+  "key.swordandstaff.skill_3": "Skill 3 (Special)",
+  "key.swordandstaff.skill_4": "Skill 4 (Dash / Mobility)",
+  "key.swordandstaff.ultimate": "Ultimate Skill",
+  "hud.swordandstaff.combo": "COMBO",
+  "hud.swordandstaff.ready": "READY",
+  "tooltip.swordandstaff.element": "Element: %s",
+  "tooltip.swordandstaff.style": "Style: %s",
+  "tooltip.swordandstaff.m1_combo": "M1 Combo: %d hits",
+  "tooltip.swordandstaff.skills_hint": "Skills: [Z] Quick | [X] AoE | [C] Special | [V] Dash | [R] Ultimate"
+}

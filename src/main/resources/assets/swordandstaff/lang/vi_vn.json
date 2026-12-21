@@ -1,0 +1,21 @@
+{
+  "itemGroup.swordandstaff.weapons": "Sword and Staff (Kiếm & Trượng)",
+  "item.swordandstaff.ember_katana": "Hỏa Diệm Đao",
+  "item.swordandstaff.glacier_blade": "Băng Phong Kiếm",
+  "item.swordandstaff.void_greatsword": "Hư Không Cự Kiếm",
+  "item.swordandstaff.solar_staff": "Thái Dương Trượng",
+  "item.swordandstaff.tempest_staff": "Lôi Đình Trượng",
+  "item.swordandstaff.eclipse_staff": "Thực Nguyệt Trượng",
+  "key.categories.swordandstaff": "Sword and Staff - Chiến Đấu",
+  "key.swordandstaff.skill_1": "Skill 1 (Tấn công nhanh)",
+  "key.swordandstaff.skill_2": "Skill 2 (Diện rộng AoE)",
+  "key.swordandstaff.skill_3": "Skill 3 (Đặc biệt)",
+  "key.swordandstaff.skill_4": "Skill 4 (Di chuyển / Lao tới)",
+  "key.swordandstaff.ultimate": "Chiêu cuối (Ultimate)",
+  "hud.swordandstaff.combo": "COMBO",
+  "hud.swordandstaff.ready": "SẴN SÀNG",
+  "tooltip.swordandstaff.element": "Nguyên tố: %s",
+  "tooltip.swordandstaff.style": "Phong cách: %s",
+  "tooltip.swordandstaff.m1_combo": "Combo M1: %d đòn",
+  "tooltip.swordandstaff.skills_hint": "Kỹ năng: [Z] Nhanh | [X] AoE | [C] Đặc biệt | [V] Lao | [R] Ultimate"
+}
