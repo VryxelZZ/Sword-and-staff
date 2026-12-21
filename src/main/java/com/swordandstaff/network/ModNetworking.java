@@ -62,7 +62,7 @@ public class ModNetworking {
                         PacketCodecs.DOUBLE, DamageIndicatorPayload::z,
                         PacketCodecs.FLOAT, DamageIndicatorPayload::amount,
                         PacketCodecs.BOOL, DamageIndicatorPayload::isCrit,
-                        PacketCodecs.INT, DamageIndicatorPayload::colorHex,
+                        PacketCodecs.INTEGER, DamageIndicatorPayload::colorHex,
                         PacketCodecs.BOOL, DamageIndicatorPayload::isKill,
                         DamageIndicatorPayload::new
                 );
