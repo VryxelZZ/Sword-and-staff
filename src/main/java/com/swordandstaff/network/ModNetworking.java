@@ -77,7 +77,6 @@ public class ModNetworking {
                         )
                 );
         @Override public Id<? extends CustomPayload> getId() { return ID; }
-    }       @Override public Id<? extends CustomPayload> getId() { return ID; }
     }
 
     public record VfxEventPayload(
