@@ -56,17 +56,28 @@ public class ModNetworking {
     public record DamageIndicatorPayload(double x, double y, double z, float amount, boolean isCrit, int colorHex, boolean isKill) implements CustomPayload {
         public static final Id<DamageIndicatorPayload> ID = new Id<>(SwordAndStaffMod.id("damage_ind"));
         public static final PacketCodec<RegistryByteBuf, DamageIndicatorPayload> CODEC =
-                PacketCodec.tuple(
-                        PacketCodecs.DOUBLE, DamageIndicatorPayload::x,
-                        PacketCodecs.DOUBLE, DamageIndicatorPayload::y,
-                        PacketCodecs.DOUBLE, DamageIndicatorPayload::z,
-                        PacketCodecs.FLOAT, DamageIndicatorPayload::amount,
-                        PacketCodecs.BOOL, DamageIndicatorPayload::isCrit,
-                        PacketCodecs.INTEGER, DamageIndicatorPayload::colorHex,
-                        PacketCodecs.BOOL, DamageIndicatorPayload::isKill,
-                        DamageIndicatorPayload::new
+                PacketCodec.of(
+                        (v, buf) -> {
+                            buf.writeDouble(v.x);
+                            buf.writeDouble(v.y);
+                            buf.writeDouble(v.z);
+                            buf.writeFloat(v.amount);
+                            buf.writeBoolean(v.isCrit);
+                            buf.writeInt(v.colorHex);
+                            buf.writeBoolean(v.isKill);
+                        },
+                        buf -> new DamageIndicatorPayload(
+                                buf.readDouble(),
+                                buf.readDouble(),
+                                buf.readDouble(),
+                                buf.readFloat(),
+                                buf.readBoolean(),
+                                buf.readInt(),
+                                buf.readBoolean()
+                        )
                 );
         @Override public Id<? extends CustomPayload> getId() { return ID; }
+    }       @Override public Id<? extends CustomPayload> getId() { return ID; }
     }
 
     public record VfxEventPayload(
